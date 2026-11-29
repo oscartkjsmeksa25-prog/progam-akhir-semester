@@ -12,3 +12,6 @@ while True:
     print("3. Keluar")
 
     pilih = input("Masukkan pilihan 1-3: ")
+
+    if pilih == "1":
+        print("Mata uang: USD, JPY, EUR, SGD")
